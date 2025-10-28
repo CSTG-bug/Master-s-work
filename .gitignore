@@ -1,25 +1,15 @@
-# Byte-compiled / optimized / DLL files
+# Python
 __pycache__/
-*.py[cod]
-*$py.class
-
-# Virtual environments
-.venv/
-venv/
-env/
-
-# Packaging
-build/
-dist/
-*.egg-info/
+*.pyc
+*.pyo
 
 # Jupyter
 .ipynb_checkpoints/
 
-# OS files
+# JetBrains / IntelliJ / PyCharm
+.idea/
+*.iml
+
+# OS
 .DS_Store
 Thumbs.db
-
-# IDE
-.vscode/
-.idea/
